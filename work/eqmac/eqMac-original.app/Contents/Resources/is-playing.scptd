@@ -1,0 +1,14 @@
+use framework "AppKit"
+
+on run
+	set MediaRemote to current application's NSBundle's bundleWithPath:"/System/Library/PrivateFrameworks/MediaRemote.framework/"
+	MediaRemote's load()
+	
+	set MRNowPlayingRequest to current application's NSClassFromString("MRNowPlayingRequest")
+	
+	set infoDict to MRNowPlayingRequest's localNowPlayingItem()'s nowPlayingInfo()
+	
+	set isPlaying to (infoDict's valueForKey:"kMRMediaRemoteNowPlayingInfoPlaybackRate") as integer
+	
+	return isPlaying
+end run

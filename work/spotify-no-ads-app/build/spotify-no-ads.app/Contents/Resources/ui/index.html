@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>spotify-no-ads</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="win">
+
+  <header id="bar">
+    <div class="brand">spotify<span>.no-ads</span></div>
+    <button class="x" id="btnclose" title="Đóng (Esc)">&#xEBC2;</button>
+  </header>
+
+  <main id="body">
+
+    <section id="hero">
+      <div class="badge" id="badge">&#xF438;</div>
+      <h1 id="title">Đang kiểm tra…</h1>
+      <p id="sub">chờ một chút</p>
+    </section>
+
+    <button id="act" class="act" disabled>
+      <span class="ic" id="actic">&#xF438;</span>
+      <span id="actlabel">Đang kiểm tra…</span>
+      <span class="spin" id="actspin" hidden></span>
+    </button>
+
+  </main>
+
+  <footer id="foot">
+    chế độ an toàn (stealth)
+  </footer>
+
+</div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
